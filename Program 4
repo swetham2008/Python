@@ -1,0 +1,19 @@
+class Student:
+def getStudentDetails(self):
+self.rollno = input("Enter Roll Number:")
+self.name = input("Enter Name:")
+self.physics = int(input("Enter Physics Marks:"))
+self.chemistry = int(input("Enter chemistry Marks:"))
+self.maths = int(input("Enter maths Marks:"))
+class SDetails(Student):
+def printResult(self):
+self.percentage = ((self.physics + self.chemistry + self.maths) / 300 * 100)
+print(self.rollno,self.name,self.percentage)
+s1 = SDetails()
+s1.getStudentDetails()
+print("Result:")
+s1.printResult()
+if (s1.percentage > 70):
+s1.physics += 9
+print("Result after adding grace marks...")
+s1.printResult()
